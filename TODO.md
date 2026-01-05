@@ -1,0 +1,7 @@
+- [x] Add global smooth scrolling behavior to CSS
+- [x] Optimize reveal-on-scroll animations (increase threshold, adjust easing)
+- [x] Add will-change properties for better performance on animating elements
+- [x] Optimize parallax effect in scripts.js (already throttled with rAF)
+- [x] Add hardware acceleration to background animations
+- [x] Improve IntersectionObserver with rootMargin and unobserve after animation
+- Test and verify smoothness improvements
